@@ -1,0 +1,13 @@
+**
+!engine/
+!engine/*.txt
+!engine/*.py
+!runpod/
+!runpod/handler.py
+!runpod/Dockerfile
+!web/
+!web/public/
+!web/public/*.wav
+
+!hosted/
+!hosted/audio_jobs.py

@@ -1,0 +1,16 @@
+name = "overdub-studio"
+main = "../cloudflare/src/index.ts"
+compatibility_date = "2026-12-18"
+assets = { directory = "./dist", binding = "ASSETS", run_worker_first = true, not_found_handling = "single-page-application" }
+
+[[r2_buckets]]
+binding = "AUDIO"
+bucket_name = "overdub-audio"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "overdub-projects"
+database_id = "38ae94cb-b150-420e-b35c-766668a3cc3f"
+
+[vars]
+MODAL_API_URL = "https://goodyboy301--overdub-audio-api.us-east.modal.run"

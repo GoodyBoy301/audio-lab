@@ -1,0 +1,9 @@
+.bootstrap/
+.venv/
+node_modules/
+dist/
+projects/
+models/
+__pycache__/
+.DS_Store
+test-results/
